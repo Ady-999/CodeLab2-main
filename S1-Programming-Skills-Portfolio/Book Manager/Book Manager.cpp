@@ -181,6 +181,7 @@ public:
 
     void save() const
     {
+        // The supplied data format is unquoted CSV; commas in fields are rejected.
         std::ofstream output(dataFile, std::ios::trunc);
         if (!output)
         {
@@ -222,6 +223,7 @@ private:
                 continue;
             }
 
+            // The five supplied fields require exactly four separators.
             if (std::count(line.begin(), line.end(), ',') != 4)
             {
                 throw std::runtime_error("Invalid CSV record on line " +

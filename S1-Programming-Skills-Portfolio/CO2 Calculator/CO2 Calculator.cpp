@@ -20,6 +20,7 @@ struct EmissionSource
 
     double annualEmissionsKg() const
     {
+        // The factor and activity must use the same unit, yielding kg CO2e.
         const double emissions = annualActivity * factorKgPerUnit;
         if (!std::isfinite(emissions))
         {

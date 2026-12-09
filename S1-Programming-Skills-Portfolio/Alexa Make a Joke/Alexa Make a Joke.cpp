@@ -92,6 +92,7 @@ private:
                 continue;
             }
 
+            // The supplied format joins the setup and punchline at the first '?'.
             const std::size_t separator = line.find('?');
             if (separator == std::string::npos || separator + 1 == line.size())
             {
@@ -115,6 +116,7 @@ private:
 
     void reshuffle()
     {
+        // Shuffle indexes so each joke is shown once before a new cycle.
         order.resize(jokes.size());
         for (std::size_t index = 0; index < order.size(); ++index)
         {
