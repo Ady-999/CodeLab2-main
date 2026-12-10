@@ -54,12 +54,12 @@ lengths of 100 and 200 lines respectively. These implementations exceed those
 limits; confirm the current challenge instructions and line limits with your
 tutor before submission. The current archive does not contain those instructions.
 
-`Programming Skills Portfolio Documentation.docx` is a template with prompts
-for the three challenge explanations and an AI acknowledgement. The brief
-requires 200-250 words of personal explanation per challenge (600-750 total);
-write these in your own words, check assumptions against the detailed prompts
-supplied by your tutor, and replace the repository URL placeholder. The five
-Moodle quizzes are not included in this workspace and must be completed on
-Moodle. The extracted project must be pushed to your CodeLab II GitHub
-repository before submitting the documentation; use the repository URL in the
-document.
+`Programming Skills Portfolio Documentation.docx` contains AI-generated draft
+explanations and an acknowledgement. The brief requires the majority of the
+written content to be the student's own. Substantially rewrite the explanations
+in your own words and verify them against your understanding and the detailed
+challenge prompts; maintain 200-250 words per challenge (600-750 total).
+Replace the repository URL placeholder and review the acknowledgement and
+references before submission. The five Moodle quizzes are not included in this
+workspace and must be completed on Moodle. This project must be pushed to your
+assigned CodeLab II GitHub repository before submitting the documentation.
